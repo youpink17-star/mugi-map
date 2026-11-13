@@ -81,8 +81,7 @@ export const STORE_TIERS: StoreTier[] = [
         desc: "콘텐츠 만드는 사이트에 마케팅 설계법·잘된 광고 모음까지 한 번에",
         badge: "NOTION",
         envKey: "NEXT_PUBLIC_URL_STUDIO_FULL",
-        // 판매 페이지는 https://mugimaker.com/shop_view/?idx=20 — 아직 비공개라 링크를 걸지 않는다("준비 중" 표시).
-        // 공개되면 여기에 defaultUrl 로 넣는다.
+        defaultUrl: "https://mugimaker.com/shop_view/?idx=20",
       },
     ],
   },

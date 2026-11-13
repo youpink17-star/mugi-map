@@ -2,10 +2,10 @@
 import Link from "next/link";
 
 // 위키/결과에서 "실제 콘텐츠·판매 구조로 바꾸고 싶다면" 업셀.
-// 제조실 / 1:1 컨설팅 외부 링크로 연결. env 없으면 준비 중 표시.
+// 제조실 / 1:1 컨설팅 외부 링크로 연결. env가 없으면 아래 기본 주소(무기상점과 같은 주소).
 // NEXT_PUBLIC_* 은 클라이언트에서 정적 치환되므로 직접 참조 가능.
-const STUDIO_URL = process.env.NEXT_PUBLIC_URL_STUDIO_FULL || "";
-const CONSULT_URL = process.env.NEXT_PUBLIC_URL_DIAG_1ON1 || "";
+const STUDIO_URL = process.env.NEXT_PUBLIC_URL_STUDIO_FULL || "https://mugimaker.com/shop_view/?idx=20";
+const CONSULT_URL = process.env.NEXT_PUBLIC_URL_DIAG_1ON1 || "https://mugimaker.com/30";
 
 export default function UpsellCard() {
   const items = [
