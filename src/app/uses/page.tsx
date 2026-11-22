@@ -5,7 +5,7 @@ import BottomTabs from "@/components/BottomTabs";
 import { WIKI_USES } from "@/lib/wikiUses";
 
 export const metadata: Metadata = {
-  title: "지도 활용법 — 무기지도",
+  title: "지도 활용법 | 무기지도",
   description: "다 채운 사업 지도를 어디에 쓰는지. AI에게 내 브랜드 알려주기, 소개 문구 뽑기, 같이 일할 사람에게 넘기기.",
 };
 
