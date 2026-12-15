@@ -16,7 +16,10 @@ export const metadata: Metadata = {
     url: "https://map.mugimaker.com",
     title: "무기지도 | 1인 사업가의 사업 로드맵",
     description: "흩어진 내 사업을 한 장의 지도로 모아, 다음에 갈 방향을 짚어줍니다.",
+    // 카톡·인스타 등에 링크를 붙였을 때 뜨는 공유 그림 (1200×630)
+    images: [{ url: "/og-share.jpg", width: 1200, height: 630 }],
   },
+  twitter: { card: "summary_large_image", images: ["/og-share.jpg"] },
 };
 
 export const viewport: Viewport = {
